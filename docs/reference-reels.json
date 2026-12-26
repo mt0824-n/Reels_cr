@@ -1,0 +1,97 @@
+{
+  "inspectedAt": "2026-12-25",
+  "note": "Logged-out Instagram web views do not expose play counts, follower counts, or durations. Stack inferences are visual unless explicitly stated in caption.",
+  "reels": [
+    {
+      "id": "DhWKBSrhhO4",
+      "url": "https://www.instagram.com/reel/DhWKBSrhhO4/",
+      "creator": "@gmz3vo",
+      "language": "en",
+      "postedDate": "2026-12-24",
+      "likes": 10923,
+      "comments": 32,
+      "aiLabelShown": false,
+      "style": "Stylized 3D car chase + tuxedo cat bank robber",
+      "likelyStack": "Programmatic 3D (Blender bpy or Three.js) + HUD card + TTS + FFmpeg",
+      "monetizationAngle": "Pure viral comedy reach (weak native IG payout)"
+    },
+    {
+      "id": "DhU8PNHi-Hw",
+      "url": "https://www.instagram.com/reel/DhU8PNHi-Hw/",
+      "creator": "@aadit.yaai",
+      "language": "en",
+      "postedDate": "2026-12-24",
+      "likes": 5157,
+      "comments": 2204,
+      "aiLabelShown": false,
+      "style": "Dark-mode 2D/2.5D UI motion-graphics tutorial",
+      "likelyStack": "Explicitly stated: Google Antigravity + HyperFrames + FFmpeg + Whisper + Edge TTS",
+      "monetizationAngle": "Comment-bait DM funnel ('Comment REELS')"
+    },
+    {
+      "id": "DhWPYB_TT12",
+      "url": "https://www.instagram.com/reel/DhWPYB_TT12/",
+      "creator": "@goofdilemma",
+      "language": "en",
+      "postedDate": "2026-12-24",
+      "likes": 73500,
+      "comments": 87,
+      "aiLabelShown": false,
+      "style": "Low-poly blocky 3D classroom comedy skit",
+      "likelyStack": "Programmatic low-poly 3D (Blender bpy / Three.js) + snappy cuts",
+      "monetizationAngle": "Pure viral entertainment"
+    },
+    {
+      "id": "DhXEzKphFeu",
+      "url": "https://www.instagram.com/reel/DhXEzKphFeu/",
+      "creator": "@if_macauvibe",
+      "language": "yue",
+      "postedDate": "2026-12-24",
+      "likes": 1998,
+      "comments": 16,
+      "aiLabelShown": false,
+      "style": "3D vinyl-toy capsule-body office character + height-chart HUD pills",
+      "likelyStack": "Programmatic 3D (Three.js / Blender) + HUD pills + Cantonese TTS",
+      "monetizationAngle": "Cross-posted IG/Douyin; underserved Macau/HK curiosity niche"
+    },
+    {
+      "id": "DgQZAVyB8rT",
+      "url": "https://www.instagram.com/reel/DgQZAVyB8rT/",
+      "creator": "@stick_storiess",
+      "language": "en",
+      "postedDate": "2026-11-27",
+      "likes": 3558,
+      "comments": 12,
+      "aiLabelShown": false,
+      "style": "2D stick-head cartoon over warm illustrated office scenes + dark-blue top HUD",
+      "likelyStack": "AI/illustrated stills + 2D rig + HyperFrames/Remotion HUD + TTS + Whisper",
+      "monetizationAngle": "Repeatable 'A day at [Company/Role]' high-RPM finance/tech series"
+    },
+    {
+      "id": "DhSj8GKuyRS",
+      "url": "https://www.instagram.com/reel/DhSj8GKuyRS/",
+      "creator": "@dseecon.innercircle",
+      "language": "yue+en",
+      "postedDate": "2026-12-23",
+      "likes": 3257,
+      "comments": 164,
+      "aiLabelShown": false,
+      "style": "3D vinyl-toy figurines around HK school/minibus landmarks + topic pills",
+      "likelyStack": "Programmatic 3D (Three.js / Blender) + Cantonese/EN TTS + topic pills",
+      "monetizationAngle": "Funnels straight to bio link (Inner Circle DSE Econ AI study app)"
+    },
+    {
+      "id": "DhXIjSDhQvy",
+      "url": "https://www.instagram.com/reel/DhXIjSDhQvy/",
+      "creator": "@shogo.labs",
+      "language": "en",
+      "postedDate": "2026-12-24",
+      "likes": 3057,
+      "comments": 47,
+      "aiLabelShown": true,
+      "style": "Cinematic Pixar/clay 3D founder + glowing purple holograms + robot buddy",
+      "likelyStack": "Generative AI Video (keyframes -> Kling/Seedance/Veo I2V + lip-sync + ElevenLabs) or Blender + AI",
+      "monetizationAngle": "AI/startup satire series; strong tech-sponsor & SaaS affiliate fit"
+    }
+  ]
+}

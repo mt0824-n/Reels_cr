@@ -1,0 +1,68 @@
+{
+  "episodeId": "zh-coffee-tax",
+  "archetype": "vinyl-3d",
+  "language": "zh",
+  "handle": "@your.studio.zh",
+  "seriesTag": "冷知识",
+  "title": "每天一杯咖啡一年多少钱？",
+  "audioFile": "",
+  "accentColor": "#FFD60A",
+  "characterColor": "#0EA5E9",
+  "secondaryColor": "#10B981",
+  "showHeightRuler": true,
+  "showCoworker": true,
+  "beats": [
+    {
+      "id": "hook",
+      "durationSec": 3.5,
+      "speaker": "小陈",
+      "displayText": "如果每省下一杯咖啡，你就长高 1cm？",
+      "highlightWord": "长高 1cm",
+      "ttsText": "如果每省下一杯咖啡，你就长高一厘米？",
+      "camera": "establishing",
+      "pose": "talk",
+      "heightMeters": 1.65,
+      "metricLabel": "第 1 天",
+      "metricValue": "¥35"
+    },
+    {
+      "id": "month",
+      "durationSec": 3.5,
+      "speaker": "小陈",
+      "displayText": "一个月不喝，钱包瞬间多了 ¥1,050！",
+      "highlightWord": "¥1,050",
+      "ttsText": "一个月不喝，钱包瞬间多了一千零五十块！",
+      "camera": "ruler",
+      "pose": "wave",
+      "heightMeters": 1.76,
+      "metricLabel": "30 天",
+      "metricValue": "¥1,050"
+    },
+    {
+      "id": "year",
+      "durationSec": 4,
+      "speaker": "同事",
+      "displayText": "坚持一年就是 ¥12,775，直接够买一台高配主机！",
+      "highlightWord": "¥12,775",
+      "ttsText": "坚持一年就是一万两千七百七十五，直接够买一台高配主机！",
+      "camera": "side",
+      "pose": "shock",
+      "heightMeters": 1.92,
+      "metricLabel": "365 天",
+      "metricValue": "¥12,775"
+    },
+    {
+      "id": "cta",
+      "durationSec": 4,
+      "speaker": "小陈",
+      "displayText": "但问题是……早上没咖啡我真的醒不过来。",
+      "highlightWord": "醒不过来",
+      "ttsText": "但问题是，早上没咖啡我真的醒不过来。",
+      "camera": "dramatic",
+      "pose": "celebrate",
+      "heightMeters": 1.65,
+      "metricLabel": "现实",
+      "metricValue": "还是喝吧"
+    }
+  ]
+}

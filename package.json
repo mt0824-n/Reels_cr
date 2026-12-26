@@ -1,0 +1,32 @@
+{
+  "name": "reels-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable trilingual (EN / Mandarin / Cantonese) programmatic Reels Studio built with Remotion + Three.js + Edge TTS + Whisper",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "tsc --noEmit",
+    "render:yue": "node scripts/render_reel.mjs episodes/yue-height-whatif.json out/yue-height-whatif.mp4",
+    "render:zh": "node scripts/render_reel.mjs episodes/zh-coffee-tax.json out/zh-coffee-tax.mp4",
+    "render:en": "node scripts/render_reel.mjs episodes/en-quant-day.json out/en-quant-day.mp4",
+    "render:all": "bash scripts/batch_render.sh"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.1.2",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551",
+    "three": "^0.175.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.175.0",
+    "typescript": "^5.7.0"
+  }
+}

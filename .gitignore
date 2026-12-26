@@ -1,0 +1,9 @@
+node_modules
+out
+.venv
+__pycache__
+*.pyc
+public/audio/*
+!public/audio/.gitkeep
+.DS_Store
+*.log

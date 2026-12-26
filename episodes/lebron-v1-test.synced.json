@@ -1,0 +1,508 @@
+{
+  "episodeId": "lebron-v1-test",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+12% + atempo=1.19",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 44.999,
+  "totalSpeechSec": 41.188,
+  "beats": [
+    {
+      "id": "hook",
+      "yearHud": "YEAR 01 · 2003",
+      "era": "cle_early",
+      "subtitleText": "Oct 29, 2003. First day on the job.",
+      "chunks": [
+        "Oct 29, 2003.",
+        "First day on the job."
+      ],
+      "highlight": "First day",
+      "sfx": "whoosh_whistle",
+      "image": "images/lebron/cle_2008_chalk.jpg",
+      "cardType": "hook",
+      "beatIndex": 0,
+      "startSec": 0.0,
+      "speechStartSec": 0.08,
+      "speechEndSec": 2.706,
+      "endSec": 2.914,
+      "durationSec": 2.914,
+      "speechDurSec": 2.626,
+      "gapAfterSec": 0.208,
+      "timedChunks": [
+        {
+          "text": "Oct 29, 2003.",
+          "startSec": 0.08,
+          "endSec": 1.084
+        },
+        {
+          "text": "First day on the job.",
+          "startSec": 1.084,
+          "endSec": 2.706
+        }
+      ]
+    },
+    {
+      "id": "debut_stats",
+      "yearHud": "YEAR 01 · 2003",
+      "era": "cle_early",
+      "subtitleText": "At 18, LeBron drops 25, 6, 9, and 4 steals.",
+      "chunks": [
+        "At 18, LeBron drops",
+        "25, 6, 9—",
+        "and 4 steals."
+      ],
+      "highlight": "25, 6, 9—",
+      "sfx": "clicks",
+      "image": "images/lebron/cle_2009_mvp.jpg",
+      "cardType": "debut_stats",
+      "beatIndex": 1,
+      "startSec": 2.914,
+      "speechStartSec": 2.914,
+      "speechEndSec": 6.904,
+      "endSec": 7.056,
+      "durationSec": 4.142,
+      "speechDurSec": 3.99,
+      "gapAfterSec": 0.152,
+      "timedChunks": [
+        {
+          "text": "At 18, LeBron drops",
+          "startSec": 2.914,
+          "endSec": 4.763
+        },
+        {
+          "text": "25, 6, 9—",
+          "startSec": 4.763,
+          "endSec": 5.639
+        },
+        {
+          "text": "and 4 steals.",
+          "startSec": 5.639,
+          "endSec": 6.904
+        }
+      ]
+    },
+    {
+      "id": "roy",
+      "yearHud": "YEAR 01 · 2004",
+      "era": "cle_early",
+      "subtitleText": "Carried rookie luggage—then won Rookie of the Year.",
+      "chunks": [
+        "Carried rookie luggage—",
+        "then won Rookie",
+        "of the Year."
+      ],
+      "highlight": "Rookie",
+      "sfx": "rimshot_pop",
+      "image": "",
+      "cardType": "roy",
+      "beatIndex": 2,
+      "startSec": 7.056,
+      "speechStartSec": 7.056,
+      "speechEndSec": 9.806,
+      "endSec": 9.958,
+      "durationSec": 2.902,
+      "speechDurSec": 2.75,
+      "gapAfterSec": 0.152,
+      "timedChunks": [
+        {
+          "text": "Carried rookie luggage—",
+          "startSec": 7.056,
+          "endSec": 8.321
+        },
+        {
+          "text": "then won Rookie",
+          "startSec": 8.321,
+          "endSec": 9.146
+        },
+        {
+          "text": "of the Year.",
+          "startSec": 9.146,
+          "endSec": 9.806
+        }
+      ]
+    },
+    {
+      "id": "cle_to_mia",
+      "yearHud": "YEAR 08 · 2010",
+      "era": "mia",
+      "subtitleText": "Two MVPs in Cleveland—then took his talents to Miami.",
+      "chunks": [
+        "Two MVPs in Cleveland—",
+        "took his talents to Miami."
+      ],
+      "highlight": "Miami.",
+      "sfx": "fast_swoosh",
+      "image": "images/lebron/mia_2012.jpg",
+      "prevImage": "images/lebron/cle_2009_mvp.jpg",
+      "cardType": "wipe_cle_mia",
+      "beatIndex": 3,
+      "startSec": 9.958,
+      "speechStartSec": 9.958,
+      "speechEndSec": 12.724,
+      "endSec": 12.932,
+      "durationSec": 2.974,
+      "speechDurSec": 2.766,
+      "gapAfterSec": 0.208,
+      "timedChunks": [
+        {
+          "text": "Two MVPs in Cleveland—",
+          "startSec": 9.958,
+          "endSec": 11.226
+        },
+        {
+          "text": "took his talents to Miami.",
+          "startSec": 11.226,
+          "endSec": 12.724
+        }
+      ]
+    },
+    {
+      "id": "mia_titles",
+      "yearHud": "YEAR 10 · 2013",
+      "era": "mia",
+      "subtitleText": "Back-to-back titles in 2012 and 2013.",
+      "chunks": [
+        "Back-to-back titles",
+        "in 2012 and 2013."
+      ],
+      "highlight": "Back-to-back titles",
+      "sfx": "crowd_swell",
+      "image": "images/lebron/mia_2013_gsw.jpg",
+      "cardType": "rings_mia",
+      "beatIndex": 4,
+      "startSec": 12.932,
+      "speechStartSec": 12.932,
+      "speechEndSec": 15.098,
+      "endSec": 15.373,
+      "durationSec": 2.441,
+      "speechDurSec": 2.166,
+      "gapAfterSec": 0.275,
+      "timedChunks": [
+        {
+          "text": "Back-to-back titles",
+          "startSec": 12.932,
+          "endSec": 14.075
+        },
+        {
+          "text": "in 2012 and 2013.",
+          "startSec": 14.075,
+          "endSec": 15.098
+        }
+      ]
+    },
+    {
+      "id": "cle_2016",
+      "yearHud": "YEAR 13 · 2016",
+      "era": "cle_2016",
+      "subtitleText": "Back home to Cleveland—the franchise's first ring.",
+      "chunks": [
+        "Back home to Cleveland—",
+        "delivers the first ring."
+      ],
+      "highlight": "first ring.",
+      "sfx": "bass_cheer",
+      "image": "images/lebron/cle_2016_dunk.jpg",
+      "cardType": "rings_cle",
+      "beatIndex": 5,
+      "startSec": 15.373,
+      "speechStartSec": 15.373,
+      "speechEndSec": 18.2,
+      "endSec": 18.475,
+      "durationSec": 3.102,
+      "speechDurSec": 2.827,
+      "gapAfterSec": 0.275,
+      "timedChunks": [
+        {
+          "text": "Back home to Cleveland—",
+          "startSec": 15.373,
+          "endSec": 16.756
+        },
+        {
+          "text": "delivers the first ring.",
+          "startSec": 16.756,
+          "endSec": 18.2
+        }
+      ]
+    },
+    {
+      "id": "lal_2020",
+      "yearHud": "YEAR 17 · 2020",
+      "era": "lal",
+      "subtitleText": "Move to LA. Ring #4 with the Lakers in 2020.",
+      "chunks": [
+        "Move to LA.",
+        "Ring #4 with Lakers (2020)."
+      ],
+      "highlight": "Ring #4",
+      "sfx": "swoosh_ding",
+      "image": "images/lebron/lal_2023.jpg",
+      "cardType": "wipe_cle_lal",
+      "beatIndex": 6,
+      "startSec": 18.475,
+      "speechStartSec": 18.475,
+      "speechEndSec": 20.907,
+      "endSec": 21.059,
+      "durationSec": 2.584,
+      "speechDurSec": 2.432,
+      "gapAfterSec": 0.152,
+      "timedChunks": [
+        {
+          "text": "Move to LA.",
+          "startSec": 18.475,
+          "endSec": 19.179
+        },
+        {
+          "text": "Ring #4 with Lakers (2020).",
+          "startSec": 19.179,
+          "endSec": 20.907
+        }
+      ]
+    },
+    {
+      "id": "kareem",
+      "yearHud": "YEAR 20 · 2023",
+      "era": "lal",
+      "subtitleText": "Feb 2023: breaks Kareem's all-time scoring mark.",
+      "chunks": [
+        "Feb 2023: breaks Kareem's",
+        "all-time scoring mark."
+      ],
+      "highlight": "all-time scoring mark.",
+      "sfx": "rising_chime",
+      "image": "images/lebron/lal_2023.jpg",
+      "cardType": "kareem",
+      "beatIndex": 7,
+      "startSec": 21.059,
+      "speechStartSec": 21.059,
+      "speechEndSec": 24.11,
+      "endSec": 24.385,
+      "durationSec": 3.326,
+      "speechDurSec": 3.051,
+      "gapAfterSec": 0.275,
+      "timedChunks": [
+        {
+          "text": "Feb 2023: breaks Kareem's",
+          "startSec": 21.059,
+          "endSec": 22.682
+        },
+        {
+          "text": "all-time scoring mark.",
+          "startSec": 22.682,
+          "endSec": 24.11
+        }
+      ]
+    },
+    {
+      "id": "40k",
+      "yearHud": "YEAR 21 · 2024",
+      "era": "lal",
+      "subtitleText": "Mar 2, 2024: first ever to 40,000 points.",
+      "chunks": [
+        "Mar 2, 2024:",
+        "first ever to 40,000 points."
+      ],
+      "highlight": "40,000 points.",
+      "sfx": "buzzer_pop",
+      "image": "images/lebron/lal_2024_shot.jpg",
+      "cardType": "points_40k",
+      "beatIndex": 8,
+      "startSec": 24.385,
+      "speechStartSec": 24.385,
+      "speechEndSec": 27.942,
+      "endSec": 28.217,
+      "durationSec": 3.832,
+      "speechDurSec": 3.557,
+      "gapAfterSec": 0.275,
+      "timedChunks": [
+        {
+          "text": "Mar 2, 2024:",
+          "startSec": 24.385,
+          "endSec": 25.452
+        },
+        {
+          "text": "first ever to 40,000 points.",
+          "startSec": 25.452,
+          "endSec": 27.942
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "yearHud": "YEAR 21 · 2024",
+      "era": "usa",
+      "subtitleText": "Didn't stop there—gold medal in Paris.",
+      "chunks": [
+        "Didn't stop there—",
+        "gold medal in Paris."
+      ],
+      "highlight": "gold medal",
+      "sfx": "shimmer",
+      "image": "images/lebron/usa_2024_paris.jpg",
+      "cardType": "paris_gold",
+      "beatIndex": 9,
+      "startSec": 28.217,
+      "speechStartSec": 28.217,
+      "speechEndSec": 30.453,
+      "endSec": 30.728,
+      "durationSec": 2.511,
+      "speechDurSec": 2.236,
+      "gapAfterSec": 0.275,
+      "timedChunks": [
+        {
+          "text": "Didn't stop there—",
+          "startSec": 28.217,
+          "endSec": 29.276
+        },
+        {
+          "text": "gold medal in Paris.",
+          "startSec": 29.276,
+          "endSec": 30.453
+        }
+      ]
+    },
+    {
+      "id": "hof",
+      "yearHud": "YEAR 22 · 2025",
+      "era": "usa",
+      "subtitleText": "Sept 2025: Hall of Fame while still active.",
+      "chunks": [
+        "Sept 2025: Hall of Fame",
+        "while still active."
+      ],
+      "highlight": "Hall of Fame",
+      "sfx": "shutter",
+      "image": "images/lebron/usa_2008_huddle.jpg",
+      "cardType": "hof",
+      "beatIndex": 10,
+      "startSec": 30.728,
+      "speechStartSec": 30.728,
+      "speechEndSec": 33.902,
+      "endSec": 34.054,
+      "durationSec": 3.326,
+      "speechDurSec": 3.174,
+      "gapAfterSec": 0.152,
+      "timedChunks": [
+        {
+          "text": "Sept 2025: Hall of Fame",
+          "startSec": 30.728,
+          "endSec": 32.466
+        },
+        {
+          "text": "while still active.",
+          "startSec": 32.466,
+          "endSec": 33.902
+        }
+      ]
+    },
+    {
+      "id": "phi_2026",
+      "yearHud": "YEAR 24 · 2026",
+      "era": "phi",
+      "subtitleText": "Year 24, nearly 42, in a Sixers jersey.",
+      "chunks": [
+        "Year 24, nearly 42,",
+        "wearing a Sixers jersey."
+      ],
+      "highlight": "Sixers jersey.",
+      "sfx": "whoosh",
+      "image": "",
+      "cardType": "phi_jersey",
+      "beatIndex": 11,
+      "startSec": 34.054,
+      "speechStartSec": 34.054,
+      "speechEndSec": 36.933,
+      "endSec": 37.141,
+      "durationSec": 3.087,
+      "speechDurSec": 2.879,
+      "gapAfterSec": 0.208,
+      "timedChunks": [
+        {
+          "text": "Year 24, nearly 42,",
+          "startSec": 34.054,
+          "endSec": 35.326
+        },
+        {
+          "text": "wearing a Sixers jersey.",
+          "startSec": 35.326,
+          "endSec": 36.933
+        }
+      ]
+    },
+    {
+      "id": "stats_2026",
+      "yearHud": "YEAR 24 · 2026",
+      "era": "phi",
+      "subtitleText": "1,622 games. Over 43,400 points.",
+      "chunks": [
+        "1,622 games.",
+        "Over 43,400 points."
+      ],
+      "highlight": "43,400 points.",
+      "sfx": "fast_clicks",
+      "image": "images/lebron/lal_2024_shot.jpg",
+      "cardType": "stats_2026",
+      "beatIndex": 12,
+      "startSec": 37.141,
+      "speechStartSec": 37.141,
+      "speechEndSec": 40.711,
+      "endSec": 40.916,
+      "durationSec": 3.775,
+      "speechDurSec": 3.57,
+      "gapAfterSec": 0.205,
+      "timedChunks": [
+        {
+          "text": "1,622 games.",
+          "startSec": 37.141,
+          "endSec": 38.523
+        },
+        {
+          "text": "Over 43,400 points.",
+          "startSec": 38.523,
+          "endSec": 40.711
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "yearHud": "DAY 1 → YR 24",
+      "era": "outro",
+      "subtitleText": "Day 1 to Year 24. Which milestone tops them all? Comment below.",
+      "chunks": [
+        "Day 1 to Year 24.",
+        "Which milestone tops them all?",
+        "Comment below."
+      ],
+      "highlight": "Which milestone",
+      "sfx": "outro_hit",
+      "image": "images/lebron/cle_2008_chalk.jpg",
+      "image2": "images/lebron/usa_2024_paris.jpg",
+      "cardType": "cta",
+      "beatIndex": 13,
+      "startSec": 40.916,
+      "speechStartSec": 40.916,
+      "speechEndSec": 44.079,
+      "endSec": 44.999,
+      "durationSec": 4.083,
+      "speechDurSec": 3.163,
+      "gapAfterSec": 0.92,
+      "timedChunks": [
+        {
+          "text": "Day 1 to Year 24.",
+          "startSec": 40.916,
+          "endSec": 41.797
+        },
+        {
+          "text": "Which milestone tops them all?",
+          "startSec": 41.797,
+          "endSec": 43.352
+        },
+        {
+          "text": "Comment below.",
+          "startSec": 43.352,
+          "endSec": 44.079
+        }
+      ]
+    }
+  ]
+}

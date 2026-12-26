@@ -1,0 +1,68 @@
+{
+  "episodeId": "yue-height-whatif",
+  "archetype": "vinyl-3d",
+  "language": "yue",
+  "handle": "@your.hkvibe",
+  "seriesTag": "如果系列",
+  "title": "每搭一次小巴長高 1cm？",
+  "audioFile": "audio/yue-height-whatif.mp3",
+  "accentColor": "#FFD60A",
+  "characterColor": "#3B82F6",
+  "secondaryColor": "#F97316",
+  "showHeightRuler": true,
+  "showCoworker": true,
+  "beats": [
+    {
+      "id": "hook",
+      "durationSec": 4.68,
+      "speaker": "阿明",
+      "displayText": "如果每搭一次紅色小巴，就會長高 1cm？",
+      "highlightWord": "長高 1cm",
+      "ttsText": "如果每搭一次紅色小巴，就會長高一厘米？",
+      "camera": "establishing",
+      "pose": "talk",
+      "heightMeters": 1.65,
+      "metricLabel": "原本身高",
+      "metricValue": "165 cm"
+    },
+    {
+      "id": "day10",
+      "durationSec": 4.3,
+      "speaker": "阿明",
+      "displayText": "返工放工坐十次，成個人即刻高咗一截！",
+      "highlightWord": "高咗一截",
+      "ttsText": "返工放工坐十次，成個人即刻高咗一截！",
+      "camera": "ruler",
+      "pose": "wave",
+      "heightMeters": 1.75,
+      "metricLabel": "第 10 程",
+      "metricValue": "175 cm"
+    },
+    {
+      "id": "shock",
+      "durationSec": 6.32,
+      "speaker": "同事",
+      "displayText": "喂！你今日係咪頂到小巴車頂呀？全場靜哂！",
+      "highlightWord": "全場靜哂",
+      "ttsText": "喂！你今日係咪頂到小巴車頂呀？全場靜哂！",
+      "camera": "closeup",
+      "pose": "shock",
+      "heightMeters": 1.88,
+      "metricLabel": "今日高度",
+      "metricValue": "188 cm"
+    },
+    {
+      "id": "cta",
+      "durationSec": 5.21,
+      "speaker": "阿明",
+      "displayText": "你搭開邊條線？留言話我知你會變成幾高！",
+      "highlightWord": "留言話我知",
+      "ttsText": "你搭開邊條線？留言話我知你會變成幾高！",
+      "camera": "dramatic",
+      "pose": "celebrate",
+      "heightMeters": 1.98,
+      "metricLabel": "最終",
+      "metricValue": "+33 cm"
+    }
+  ]
+}

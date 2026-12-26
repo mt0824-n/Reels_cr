@@ -1,0 +1,3 @@
+{
+  "install": "chmod +x setup-vm.sh scripts/*.sh scripts/*.py && DEBIAN_FRONTEND=noninteractive bash setup-vm.sh"
+}
